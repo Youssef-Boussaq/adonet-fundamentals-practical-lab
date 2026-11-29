@@ -1,1 +1,3 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using AdoNetFundamentals.Exercises;
+
+await SqlConnectionExercise.RunAsync();
