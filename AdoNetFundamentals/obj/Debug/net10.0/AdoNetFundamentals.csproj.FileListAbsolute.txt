@@ -1,0 +1,15 @@
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\bin\Debug\net10.0\AdoNetFundamentals.exe
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\bin\Debug\net10.0\AdoNetFundamentals.deps.json
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\bin\Debug\net10.0\AdoNetFundamentals.runtimeconfig.json
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\bin\Debug\net10.0\AdoNetFundamentals.dll
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\bin\Debug\net10.0\AdoNetFundamentals.pdb
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.AssemblyInfoInputs.cache
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.AssemblyInfo.cs
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.csproj.CoreCompileInputs.cache
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.sourcelink.json
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.dll
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\refint\AdoNetFundamentals.dll
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.pdb
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\AdoNetFundamentals.genruntimeconfig.cache
+C:\Users\bouss\source\repos\adonet-fundamentals-practical-lab\AdoNetFundamentals\obj\Debug\net10.0\ref\AdoNetFundamentals.dll
